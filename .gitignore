@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# logs / temp
+*.log
+*.tmp
+*.swp
+
+# environment / local config
+.env
+.env.local
+.env.*
+
+# PHP / JS dependencies
+/vendor/
+/node_modules/
+
+# build output
+/dist/
+/build/
+
+# generated runtime files
+/storage/uploads/*
+/storage/thumbs/*
+
+# keep protected directories in git
+!/storage/.htaccess
+!/storage/uploads/.htaccess
+!/storage/thumbs/.htaccess

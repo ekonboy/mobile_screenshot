@@ -1,0 +1,37 @@
+/* Nioicon Font - Solo iconos necesarios */
+@font-face {
+  font-family: 'Nioicon';
+  src:
+    url('../fonts/Nioicon.ttf') format('truetype'),
+    url('../fonts/Nioicon.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+.ni {
+  font-family: 'Nioicon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Iconos usados en la app */
+.ni-plus:before { content: "\eb44"; }
+.ni-grid:before { content: "\ea8a"; }
+.ni-folder:before { content: "\ea65"; }
+.ni-folder-fill:before { content: "\ea60"; }
+.ni-clock:before { content: "\e9e6"; }
+.ni-search:before { content: "\eb6c"; }
+.ni-trash:before { content: "\ec08"; }
+.ni-upload-cloud:before { content: "\ec1c"; }
+.ni-alert-circle:before { content: "\e95e"; }
+.ni-check:before { content: "\e9be"; }
+.ni-cross:before { content: "\ea07"; }
+.ni-image:before { content: "\eaa5"; }
+.ni-images:before { content: "\eaa6"; }

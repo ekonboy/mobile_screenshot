@@ -1,0 +1,12 @@
+# Permitir acceso a archivos de imagen
+<IfModule mod_authz_core.c>
+    Require all granted
+</IfModule>
+
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Allow from all
+</IfModule>
+
+# Tipos MIME para WebP
+AddType image/webp .webp
